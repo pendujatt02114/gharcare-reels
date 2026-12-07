@@ -1,0 +1,6 @@
+# GharCare Reel Music Log
+Source of truth for music already used. make_music.py picks style, key and tempo from the reel number, so never reuse a reel number. Record style, root note and bpm only after a Reel is published.
+
+1. Reel 1 (2026-12-06): bhupali-pluck, root G (MIDI 55), 72 bpm.
+2. Reel 2 (2026-12-07): soft-piano, root B (MIDI 47), 68 bpm.
+3. Reel 3 (2026-12-07): flute-dawn, root E (MIDI 52), 76 bpm.

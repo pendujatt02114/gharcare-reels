@@ -4,3 +4,4 @@ Source of truth for music already used. make_music.py picks style, key and tempo
 1. Reel 1 (2026-12-06): bhupali-pluck, root G (MIDI 55), 72 bpm.
 2. Reel 2 (2026-12-07): soft-piano, root B (MIDI 47), 68 bpm.
 3. Reel 3 (2026-12-07): flute-dawn, root E (MIDI 52), 76 bpm.
+4. Reel 4 (2026-12-08): music-box, root A (MIDI 57), 92 bpm.

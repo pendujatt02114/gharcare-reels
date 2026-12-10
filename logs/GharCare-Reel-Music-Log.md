@@ -7,3 +7,4 @@ Source of truth for music already used. make_music.py picks style, key and tempo
 4. Reel 4 (2026-12-08): music-box, root A (MIDI 57), 92 bpm.
 5. Reel 5 (2026-12-08): yaman-evening, root C (MIDI 48), 66 bpm.
 6. Reel 6 (2026-12-09): warm-guitar, root F (MIDI 53), 80 bpm.
+7. Reel 7 (2026-12-10): glass-chimes, root A (MIDI 45), 88 bpm.

@@ -10,3 +10,4 @@ Source of truth for music already used. make_music.py picks style, key and tempo
 7. Reel 7 (2026-12-10): glass-chimes, root A (MIDI 45), 88 bpm.
 8. Reel 8 (2026-12-11): kalimba-lullaby, root D (MIDI 50), 84 bpm.
 9. Reel 9 (2026-12-12): tension drone + heartbeat riser (0-23 s), then bhupali-pluck from make_music.py after the reveal drop, root G (MIDI 55), 72 bpm.
+9b. Reel 9 audio v2 (2026-12-12, hm_psi rebuild): festive-pluck, root G (MIDI 67), 112 bpm, with thuds on scene cuts.
